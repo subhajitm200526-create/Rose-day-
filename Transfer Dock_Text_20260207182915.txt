@@ -1,0 +1,39 @@
+┌─[Sabuj S@termux]─[~]
+└──╼ ❯❯❯ pkg update && pkg upgrade
+pkg install nano python cloudflared -y                                                  
+Hit:1 https://termux.net stable InRelease
+All packages are up to date.                                                            
+Hit:1 https://termux.net stable InRelease
+All packages are up to date.
+The following package was automatically installed and is no longer required:
+  pcre
+Use 'apt autoremove' to remove it.
+
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+nano is already the newest version (8.7.1).
+python is already the newest version (3.12.12-2).
+cloudflared is already the newest version (2026.2.0).
+The following package was automatically installed and is no longer required:
+  pcre
+Use 'apt autoremove' to remove it.
+
+Summary:
+  Upgrading: 0, Installing: 0, Removing: 0, Not Upgrading: 0
+
+┌─[Sabuj S@termux]─[~]
+└──╼ ❯❯❯ mkdir roseday
+cd roseday
+
+┌─[Sabuj S@termux]─[~/roseday]
+└──╼ ❯❯❯ nano index.html
+
+┌─[Sabuj S@termux]─[~/roseday]
+└──╼ ❯❯❯ python -m http.server 8080
+Serving HTTP on :: port 8080 (http://[::]:8080/) ...
+::1 - - [07/Feb/2026 18:19:36] "GET / HTTP/1.1" 200 -
+::1 - - [07/Feb/2026 18:19:37] code 404, message File not found
+::1 - - [07/Feb/2026 18:19:37] "GET /favicon.ico HTTP/1.1" 404 -
+::1 - - [07/Feb/2026 18:20:00] "GET / HTTP/1.1" 304 -
+pkg install git -y
+y
